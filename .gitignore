@@ -1,0 +1,18 @@
+# headscale source — cloned by setup.sh, not part of this repo
+headscale-base/
+
+# compiled binaries
+builds/headscale-base
+builds/headscale-commit-17
+builds/hsbench
+
+# generated config — recreate with: hsbench genpolicy
+config/policy.hujson
+config/node_manifest.json
+
+# benchmark results
+results/*.db
+results/report.md
+
+# local tooling
+.claude/
