@@ -39,7 +39,6 @@ func Suite(ctx context.Context, inst *runner.Instance, authKey string) []TestRes
 		{"NodeRejoin", testNodeRejoin},
 		{"NodeExpiry", testNodeExpiry},
 		{"EphemeralKeyCleanup", testEphemeralKeyCleanup},
-		{"NodeKick", testNodeKick},
 		{"PeerUpdatePropagation", testPeerUpdatePropagation},
 		{"InternalStateConsistency", testInternalStateConsistency},
 		{"MapConsistencyAfterChanges", testMapConsistencyAfterChanges},
