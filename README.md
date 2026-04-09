@@ -7,8 +7,8 @@ Registers fake nodes via the Noise protocol, connects real tailscale clients, ca
 ## Quick start
 
 ```bash
-# Build binaries (needs Go 1.26+ on the host)
-cd harness && GOOS=linux GOARCH=amd64 go build -o ../builds/hsbench ./cmd/hsbench/
+# Clone repo, clone headscale, build all binaries (needs Go 1.26+)
+bash setup.sh
 
 # Generate policy + run short benchmark (500 nodes, 5000 rules)
 ./scripts/run-short.sh
